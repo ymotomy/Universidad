@@ -1,0 +1,5 @@
+data/goodreads_interactions_dedup.json.gz
+data/libros.gz
+data/libros_liviano.csv.gz
+raw/
+csv/
