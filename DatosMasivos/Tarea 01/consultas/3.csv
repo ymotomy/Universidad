@@ -1,0 +1,190 @@
+trimestre,partido_politico,keyword,frecuencia,posicion
+2023-Q1,Federación Regionalista Verde Social,minería,12,1
+2023-Q1,Independiente,seguridad,346,1
+2023-Q1,Movimiento Amarillos por Chile,seguridad,25,1
+2023-Q1,Partido Acción Humanista,vivienda,7,1
+2023-Q1,Partido Comunista de Chile,protección,122,1
+2023-Q1,Partido Demócrata Cristiano,reforma,97,1
+2023-Q1,Partido Demócratas Chile,protección,62,1
+2023-Q1,Partido Ecologista Verde,migración,4,1
+2023-Q1,Partido Ecologista Verde,incendios,4,1
+2023-Q1,Partido Evolución Política (Evópoli),seguridad,43,1
+2023-Q1,Partido Frente Amplio,educación,100,1
+2023-Q1,Partido Humanista,protección,13,1
+2023-Q1,Partido Liberal de Chile,seguridad,13,1
+2023-Q1,Partido Por la Democracia,seguridad,37,1
+2023-Q1,Partido Radical Socialdemócrata,reforma,17,1
+2023-Q1,Partido Renovación Nacional,seguridad,245,1
+2023-Q1,Partido Republicano de Chile,reforma,121,1
+2023-Q1,Partido Social Cristiano,espectro,57,1
+2023-Q1,Partido Socialista de Chile,protección,277,1
+2023-Q1,Partido Unión Demócrata Independiente,seguridad,168,1
+2023-Q1,Partido por la Democracia,autismo,16,1
+2023-Q1,Partido por la Democracia,espectro,16,1
+2023-Q1,Renovación Nacional,constitución,26,1
+2023-Q1,Unión Demócrata Independiente,educación,59,1
+2023-Q2,Federación Regionalista Verde Social,cobre,15,1
+2023-Q2,Independiente,seguridad,515,1
+2023-Q2,Movimiento Amarillos por Chile,seguridad,15,1
+2023-Q2,Partido Acción Humanista,salud,10,1
+2023-Q2,Partido Acción Humanista,seguridad,10,1
+2023-Q2,Partido Comunista de Chile,seguridad,102,1
+2023-Q2,Partido Demócrata Cristiano,seguridad,110,1
+2023-Q2,Partido Demócratas Chile,seguridad,44,1
+2023-Q2,Partido Ecologista Verde,ambiente,7,1
+2023-Q2,Partido Evolución Política (Evópoli),seguridad,85,1
+2023-Q2,Partido Frente Amplio,seguridad,128,1
+2023-Q2,Partido Humanista,reincidencia,3,1
+2023-Q2,Partido Humanista,pensiones,3,1
+2023-Q2,Partido Humanista,constitución,3,1
+2023-Q2,Partido Liberal de Chile,educación,12,1
+2023-Q2,Partido Liberal de Chile,salud,12,1
+2023-Q2,Partido Por la Democracia,seguridad,71,1
+2023-Q2,Partido Radical Socialdemócrata,seguridad,4,1
+2023-Q2,Partido Renovación Nacional,seguridad,329,1
+2023-Q2,Partido Republicano de Chile,seguridad,121,1
+2023-Q2,Partido Social Cristiano,seguridad,71,1
+2023-Q2,Partido Socialista de Chile,seguridad,201,1
+2023-Q2,Partido Unión Demócrata Independiente,vivienda,268,1
+2023-Q2,Partido por la Democracia,transparencia,30,1
+2023-Q2,Renovación Nacional,biodiversidad,14,1
+2023-Q2,Unión Demócrata Independiente,desarrollo,347,1
+2023-Q3,Federación Regionalista Verde Social,educación,10,1
+2023-Q3,Independiente,seguridad,333,1
+2023-Q3,Movimiento Amarillos por Chile,seguridad,27,1
+2023-Q3,Partido Acción Humanista,urbanismo,27,1
+2023-Q3,Partido Comunista de Chile,seguridad,88,1
+2023-Q3,Partido Demócrata Cristiano,seguridad,33,1
+2023-Q3,Partido Demócratas Chile,seguridad,21,1
+2023-Q3,Partido Ecologista Verde,medio,8,1
+2023-Q3,Partido Evolución Política (Evópoli),seguridad,76,1
+2023-Q3,Partido Frente Amplio,seguridad,129,1
+2023-Q3,Partido Humanista,justicia,6,1
+2023-Q3,Partido Liberal de Chile,seguridad,13,1
+2023-Q3,Partido Por la Democracia,pensiones,27,1
+2023-Q3,Partido Radical Socialdemócrata,nacionalidad,6,1
+2023-Q3,Partido Renovación Nacional,seguridad,195,1
+2023-Q3,Partido Republicano de Chile,seguridad,101,1
+2023-Q3,Partido Social Cristiano,salud,33,1
+2023-Q3,Partido Socialista de Chile,seguridad,162,1
+2023-Q3,Partido Unión Demócrata Independiente,seguridad,154,1
+2023-Q3,Partido por la Democracia,trabajo,21,1
+2023-Q3,Renovación Nacional,protección,5,1
+2023-Q3,Unión Demócrata Independiente,salud,31,1
+2023-Q4,Federación Regionalista Verde Social,minería,23,1
+2023-Q4,Independiente,seguridad,308,1
+2023-Q4,Movimiento Amarillos por Chile,seguridad,31,1
+2023-Q4,Partido Acción Humanista,salud,35,1
+2023-Q4,Partido Comunista de Chile,presupuestos,93,1
+2023-Q4,Partido Demócrata Cristiano,educación,63,1
+2023-Q4,Partido Demócratas Chile,seguridad,24,1
+2023-Q4,Partido Ecologista Verde,apuestas,12,1
+2023-Q4,Partido Evolución Política (Evópoli),seguridad,71,1
+2023-Q4,Partido Frente Amplio,seguridad,85,1
+2023-Q4,Partido Humanista,presupuestos,5,1
+2023-Q4,Partido Liberal de Chile,seguridad,13,1
+2023-Q4,Partido Por la Democracia,pensiones,26,1
+2023-Q4,Partido Radical Socialdemócrata,salud,6,1
+2023-Q4,Partido Renovación Nacional,seguridad,368,1
+2023-Q4,Partido Republicano de Chile,seguridad,90,1
+2023-Q4,Partido Social Cristiano,seguridad,57,1
+2023-Q4,Partido Socialista de Chile,seguridad,107,1
+2023-Q4,Partido Unión Demócrata Independiente,presupuestos,200,1
+2023-Q4,Partido por la Democracia,pensiones,9,1
+2023-Q4,Renovación Nacional,sociedad,13,1
+2023-Q4,Unión Demócrata Independiente,seguridad,47,1
+2024-Q1,Federación Regionalista Verde Social,seguridad,6,1
+2024-Q1,Independiente,seguridad,297,1
+2024-Q1,Movimiento Amarillos por Chile,seguridad,9,1
+2024-Q1,Partido Acción Humanista,incendios,14,1
+2024-Q1,Partido Comunista de Chile,violencia,115,1
+2024-Q1,Partido Demócrata Cristiano,educación,33,1
+2024-Q1,Partido Demócratas Chile,violencia,32,1
+2024-Q1,Partido Ecologista Verde,medio,14,1
+2024-Q1,Partido Evolución Política (Evópoli),seguridad,28,1
+2024-Q1,Partido Frente Amplio,seguridad,92,1
+2024-Q1,Partido Humanista,justicia,30,1
+2024-Q1,Partido Liberal de Chile,artesanía,18,1
+2024-Q1,Partido Por la Democracia,seguridad,27,1
+2024-Q1,Partido Radical Socialdemócrata,pensiones,16,1
+2024-Q1,Partido Renovación Nacional,justicia,152,1
+2024-Q1,Partido Republicano de Chile,justicia,70,1
+2024-Q1,Partido Social Cristiano,salud,36,1
+2024-Q1,Partido Socialista de Chile,justicia,274,1
+2024-Q1,Partido Unión Demócrata Independiente,violencia,171,1
+2024-Q1,Partido por la Democracia,violencia,6,1
+2024-Q1,Partido por la Democracia,pensiones,6,1
+2024-Q1,Renovación Nacional,violencia,41,1
+2024-Q1,Unión Demócrata Independiente,salud,35,1
+2024-Q2,Federación Regionalista Verde Social,energía,15,1
+2024-Q2,Independiente,seguridad,332,1
+2024-Q2,Movimiento Amarillos por Chile,seguridad,16,1
+2024-Q2,Partido Acción Humanista,salud,18,1
+2024-Q2,Partido Comunista de Chile,seguridad,67,1
+2024-Q2,Partido Demócrata Cristiano,seguridad,54,1
+2024-Q2,Partido Demócratas Chile,seguridad,18,1
+2024-Q2,Partido Ecologista Verde,pensiones,6,1
+2024-Q2,Partido Evolución Política (Evópoli),seguridad,26,1
+2024-Q2,Partido Frente Amplio,salud,128,1
+2024-Q2,Partido Humanista,telecomunicaciones,7,1
+2024-Q2,Partido Liberal de Chile,seguridad,17,1
+2024-Q2,Partido Por la Democracia,seguridad,30,1
+2024-Q2,Partido Radical Socialdemócrata,seguridad,14,1
+2024-Q2,Partido Renovación Nacional,horas,309,1
+2024-Q2,Partido Republicano de Chile,seguridad,79,1
+2024-Q2,Partido Social Cristiano,seguridad,31,1
+2024-Q2,Partido Socialista de Chile,seguridad,86,1
+2024-Q2,Partido Unión Demócrata Independiente,seguridad,122,1
+2024-Q2,Partido por la Democracia,acceso,2,1
+2024-Q2,Partido por la Democracia,repatriación,2,1
+2024-Q2,Partido por la Democracia,trabajo,2,1
+2024-Q2,Partido por la Democracia,permiso,2,1
+2024-Q2,Partido por la Democracia,salud,2,1
+2024-Q2,Renovación Nacional,educación,3,1
+2024-Q2,Renovación Nacional,salud,3,1
+2024-Q2,Unión Demócrata Independiente,educación,42,1
+2024-Q3,Federación Regionalista Verde Social,seguridad,3,1
+2024-Q3,Federación Regionalista Verde Social,protección,3,1
+2024-Q3,Federación Regionalista Verde Social,educación,3,1
+2024-Q3,Independiente,seguridad,96,1
+2024-Q3,Movimiento Amarillos por Chile,elecciones,1,1
+2024-Q3,Movimiento Amarillos por Chile,derechos,1,1
+2024-Q3,Movimiento Amarillos por Chile,democracia,1,1
+2024-Q3,Movimiento Amarillos por Chile,pronunciación,1,1
+2024-Q3,Movimiento Amarillos por Chile,emergencia,1,1
+2024-Q3,Movimiento Amarillos por Chile,mapuche,1,1
+2024-Q3,Movimiento Amarillos por Chile,penitenciaria,1,1
+2024-Q3,Movimiento Amarillos por Chile,daños,1,1
+2024-Q3,Movimiento Amarillos por Chile,infraestructura,1,1
+2024-Q3,Movimiento Amarillos por Chile,pensiones,1,1
+2024-Q3,Movimiento Amarillos por Chile,reforma,1,1
+2024-Q3,Movimiento Amarillos por Chile,impuesto,1,1
+2024-Q3,Movimiento Amarillos por Chile,franca,1,1
+2024-Q3,Movimiento Amarillos por Chile,desarrollo,1,1
+2024-Q3,Partido Acción Humanista,salud,11,1
+2024-Q3,Partido Comunista de Chile,seguridad,15,1
+2024-Q3,Partido Demócrata Cristiano,seguridad,15,1
+2024-Q3,Partido Demócratas Chile,seguridad,6,1
+2024-Q3,Partido Ecologista Verde,ambiente,4,1
+2024-Q3,Partido Evolución Política (Evópoli),elecciones,5,1
+2024-Q3,Partido Evolución Política (Evópoli),reforma,5,1
+2024-Q3,Partido Frente Amplio,seguridad,18,1
+2024-Q3,Partido Frente Amplio,salud,18,1
+2024-Q3,Partido Frente Amplio,vivienda,18,1
+2024-Q3,Partido Humanista,pensiones,2,1
+2024-Q3,Partido Liberal de Chile,educación,4,1
+2024-Q3,Partido Por la Democracia,educación,17,1
+2024-Q3,Partido Radical Socialdemócrata,inversión,2,1
+2024-Q3,Partido Renovación Nacional,seguridad,53,1
+2024-Q3,Partido Republicano de Chile,contratación,339,1
+2024-Q3,Partido Social Cristiano,seguridad,15,1
+2024-Q3,Partido Socialista de Chile,seguridad,22,1
+2024-Q3,Partido Unión Demócrata Independiente,seguridad,48,1
+2024-Q3,Partido por la Democracia,pensiones,2,1
+2024-Q3,Renovación Nacional,educación,1,1
+2024-Q3,Renovación Nacional,inteligencia,1,1
+2024-Q3,Renovación Nacional,artificial,1,1
+2024-Q3,Renovación Nacional,bicentenario,1,1
+2024-Q3,Renovación Nacional,chiloé,1,1
+2024-Q3,Renovación Nacional,anexión,1,1
+2024-Q3,Unión Demócrata Independiente,vivienda,20,1

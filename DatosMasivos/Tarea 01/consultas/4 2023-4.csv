@@ -1,0 +1,94 @@
+partido_politico,keyword,frecuencia,posicion
+Federación Regionalista Verde Social,salud,3,1
+Federación Regionalista Verde Social,protección,3,1
+Federación Regionalista Verde Social,derechos,2,3
+Federación Regionalista Verde Social,energía,2,3
+Independiente,seguridad,236,1
+Independiente,ciberseguridad,73,2
+Independiente,salud,60,3
+Movimiento Amarillos por Chile,seguridad,7,1
+Movimiento Amarillos por Chile,justicia,5,2
+Movimiento Amarillos por Chile,carabineros,3,3
+Movimiento Amarillos por Chile,registro,3,3
+Movimiento Amarillos por Chile,prófugos,3,3
+Partido Acción Humanista,tabaco,6,1
+Partido Acción Humanista,nicotina,6,1
+Partido Acción Humanista,seguridad,3,3
+Partido Acción Humanista,salud,3,3
+Partido Acción Humanista,vivienda,3,3
+Partido Comunista de Chile,seguridad,26,1
+Partido Comunista de Chile,protección,22,2
+Partido Comunista de Chile,salud,14,3
+Partido Demócrata Cristiano,seguridad,30,1
+Partido Demócrata Cristiano,protección,19,2
+Partido Demócrata Cristiano,ciberseguridad,18,3
+Partido Demócratas Chile,seguridad,16,1
+Partido Demócratas Chile,protección,9,2
+Partido Demócratas Chile,biodiversidad,8,3
+Partido Ecologista Verde,ambiente,4,1
+Partido Ecologista Verde,contaminación,3,2
+Partido Ecologista Verde,medio,2,3
+Partido Ecologista Verde,aguas,2,3
+Partido Ecologista Verde,educación,2,3
+Partido Ecologista Verde,permisos,2,3
+Partido Ecologista Verde,fiscalización,2,3
+Partido Evolución Política (Evópoli),seguridad,25,1
+Partido Evolución Política (Evópoli),protección,14,2
+Partido Evolución Política (Evópoli),justicia,10,3
+Partido Frente Amplio,seguridad,44,1
+Partido Frente Amplio,salud,40,2
+Partido Frente Amplio,protección,36,3
+Partido Humanista,pensiones,2,1
+Partido Humanista,aguas,1,2
+Partido Humanista,ministros,1,2
+Partido Humanista,reglamento,1,2
+Partido Humanista,carabineros,1,2
+Partido Humanista,penas,1,2
+Partido Humanista,represión,1,2
+Partido Humanista,remuneración,1,2
+Partido Humanista,funcionarios,1,2
+Partido Humanista,reforma,1,2
+Partido Humanista,constitución,1,2
+Partido Humanista,migratoria,1,2
+Partido Humanista,educación,1,2
+Partido Humanista,financiamiento,1,2
+Partido Humanista,deudas,1,2
+Partido Humanista,reintegración,1,2
+Partido Humanista,retiro,1,2
+Partido Liberal de Chile,educación,9,1
+Partido Liberal de Chile,modificación,4,2
+Partido Liberal de Chile,salud,4,2
+Partido Por la Democracia,seguridad,22,1
+Partido Por la Democracia,pensiones,16,2
+Partido Por la Democracia,ciberseguridad,11,3
+Partido Radical Socialdemócrata,resiliencia,3,1
+Partido Radical Socialdemócrata,obras,3,1
+Partido Radical Socialdemócrata,financiero,2,3
+Partido Radical Socialdemócrata,mercado,2,3
+Partido Radical Socialdemócrata,regulación,2,3
+Partido Radical Socialdemócrata,transportes,2,3
+Partido Renovación Nacional,seguridad,96,1
+Partido Renovación Nacional,salud,39,2
+Partido Renovación Nacional,delitos,29,3
+Partido Republicano de Chile,seguridad,34,1
+Partido Republicano de Chile,pensiones,14,2
+Partido Republicano de Chile,carabineros,13,3
+Partido Social Cristiano,seguridad,30,1
+Partido Social Cristiano,salud,15,2
+Partido Social Cristiano,carabineros,8,3
+Partido Social Cristiano,registro,8,3
+Partido Socialista de Chile,seguridad,62,1
+Partido Socialista de Chile,biodiversidad,35,2
+Partido Socialista de Chile,protección,30,3
+Partido Unión Demócrata Independiente,seguridad,87,1
+Partido Unión Demócrata Independiente,ciberseguridad,33,2
+Partido Unión Demócrata Independiente,protección,29,3
+Partido por la Democracia,seguridad,2,1
+Partido por la Democracia,protección,2,1
+Partido por la Democracia,justicia,2,1
+Renovación Nacional,biodiversidad,12,1
+Renovación Nacional,protegidas,8,2
+Renovación Nacional,medioambiente,4,3
+Unión Demócrata Independiente,desarrollo,344,1
+Unión Demócrata Independiente,local,292,2
+Unión Demócrata Independiente,indígena,283,3
